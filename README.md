@@ -15,8 +15,8 @@
     <img src="https://img.shields.io/badge/Telegram-XP_OWNER99-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white">
   </a>
 
-  <a href="https://xpopu.top">
-    <img src="https://img.shields.io/badge/Website-xpopu.top-black?style=for-the-badge&logo=google-chrome&logoColor=white">
+  <a href="https://ffbdteam.com">
+    <img src="https://img.shields.io/badge/Website-ffbdteam.com-black?style=for-the-badge&logo=google-chrome&logoColor=white">
   </a>
 </p>
 
@@ -276,8 +276,8 @@ This API Uses:
 ## 🌐 Website
 
 <p align="left">
-  <a href="https://xpopu.top">
-    <img src="https://img.shields.io/badge/Website-xpopu.top-black?style=for-the-badge&logo=google-chrome&logoColor=white">
+  <a href="https://ffbdteam.com">
+    <img src="https://img.shields.io/badge/Website-FFBDTEAM.COM-black?style=for-the-badge&logo=google-chrome&logoColor=white">
   </a>
 </p>
 
@@ -285,7 +285,7 @@ This API Uses:
 
 # 🌐 Official Website
 
-https://xpopu.top
+https://ffbdteam.com
 
 ---
 
